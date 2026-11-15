@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 5.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -497,9 +497,12 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "Project Library"
+    ],
     "pinned_symbol_libs": [
-      "project components"
+      "project components",
+      "Project_Library"
     ]
   },
   "meta": {
@@ -539,7 +542,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "./",
+      "plot": "/home/vnews/Projects/AirCooler/final print/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -676,7 +679,7 @@
         "uuid": "6bcd1bff-69d3-4f1a-af01-3cb5596feb53"
       }
     ],
-    "used_designators": "R1-5,#PWR1-16,D1-2,U1-3,J1-5,SW1-3",
+    "used_designators": "DB1,K2-3,R1-5,#PWR1-16,RLY1-2,D1-2,D4,U1-3,J1-5,J7-8,SW1-3",
     "variants": []
   },
   "sheets": [
