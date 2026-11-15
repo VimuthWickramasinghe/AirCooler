@@ -544,7 +544,7 @@
       "netlist": "",
       "plot": "/home/vnews/Projects/AirCooler/final print/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "final print/AirCooler.glb",
       "vrml": ""
     },
     "page_layout_descr_file": ""

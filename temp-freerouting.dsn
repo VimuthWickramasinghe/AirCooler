@@ -52,8 +52,8 @@
       (place R4 130500 -39000 front 180 (PN 10k))
     )
     (component Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal
-      (place R1 94700 -50770 front 180 (PN R))
-      (place R2 94700 -30270 front 180 (PN R))
+      (place R1 93200 -50000 front 180 (PN R))
+      (place R2 93200 -29500 front 180 (PN R))
     )
     (component "Connector_USB:USB_A_Molex_48037-2200_Horizontal"
       (place J6 97750 -93875 front -90 (PN USB_A))
@@ -73,8 +73,8 @@
       (place R3 138500 -85580 front 90 (PN 220))
     )
     (component "Package_TO_SOT_THT:TO-92_Inline"
-      (place Q2 76000 -31270 front 90 (PN BC547))
-      (place Q1 76000 -52270 front 90 (PN BC547))
+      (place Q2 74500 -30500 front 90 (PN BC547))
+      (place Q1 74500 -51500 front 90 (PN BC547))
     )
     (component LED_THT:LED_D5.0mm
       (place D1 138540 -74580 front -90 (PN "LED-Green"))
